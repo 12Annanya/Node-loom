@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet | NodeLoom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">NodeLoom</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="wallet.html">Wallet</a>
+                <a href="send.html">Send</a>
+                <a href="receive.html">Receive</a>
+                <a href="support.html">Support</a>
+            </nav>
+            <a href="signin.html" class="btn-signin">Account</a>
+        </header>
+        <main>
+            <div class="content">
+                <h1>Your Wallet</h1>
+                <p class="description">View your balances and manage your assets securely.</p>
+                <section class="wallet-section">
+                    <div class="wallet-card">
+                        <div class="wallet-toolbar">
+                            <button id="wallet-refresh-all" class="btn-get-started btn-small">Refresh All</button>
+                        </div>
+                        <table class="wallet-table">
+                            <thead>
+                                <tr>
+                                    <th class="wallet-col-asset">Cryptocurrency</th>
+                                    <th class="wallet-col-balance">Balance</th>
+                                    <th class="wallet-col-value">Value (USD)</th>
+                                    <th class="wallet-col-pl">24h P/L</th>
+                                    <th class="wallet-col-address">Address</th>
+                                    <th class="wallet-col-actions">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="wallet-tbody"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    
+</body>
+</html>
